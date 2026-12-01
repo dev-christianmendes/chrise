@@ -7,6 +7,6 @@
   "exports": { ".": "./src/index.ts" },
   "dependencies": {
     "@chrise/core": "*",
-    "@supabase/supabase-js": "^2.49.0"
+    "@supabase/supabase-js": "^2.119.2"
   }
 }
